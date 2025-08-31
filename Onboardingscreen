@@ -1,0 +1,35 @@
+{
+  "isEnabled": true,
+  "firstScreen": {
+    "title": "Choose your friend",
+    "subtitle": "Which character would you like to\nchat with?",
+    "backgroundImageUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+    "buttonText": "Choose your idol",
+    "icons": [
+      {
+        "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+        "label": "Anime"
+      },
+      {
+        "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+        "label": "Friend"
+      },
+      {
+        "imageUrl": "https://images.unsplash.com/photo-1494790108755-2616c06cf9af?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+        "label": "Romance"
+      },
+      {
+        "imageUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+        "label": "Assistant"
+      }
+    ]
+  },
+  "secondScreen": {
+    "title": "KHOLE",
+    "subtitle": "INTERESTS",
+    "backgroundImageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+    "characterName": "KHOLE",
+    "interests": ["Fashion", "Art", "Music"],
+    "buttonText": "Unlock Premium"
+  }
+}
