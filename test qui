@@ -1,0 +1,22 @@
+[
+  {
+    "imagePath": "https://raw.githubusercontent.com/Kojaaak/KPOP-AI/refs/heads/main/A1.png",
+    "questions": [
+      {
+        "text": "What is 2 + 2?",
+        "options": ["3", "4", "5", "6"],
+        "correctIndex": 1
+      },
+      {
+        "text": "What is the capital of France?",
+        "options": ["Paris", "Berlin", "London", "Rome"],
+        "correctIndex": 0
+      },
+      {
+        "text": "Which planet is known as the Red Planet?",
+        "options": ["Earth", "Mars", "Venus", "Jupiter"],
+        "correctIndex": 1
+      }
+    ]
+  }
+]
