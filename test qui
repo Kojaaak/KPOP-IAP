@@ -1,5 +1,6 @@
 [
   {
+    "difficulty": "Easy",
     "imagePath": "https://raw.githubusercontent.com/Kojaaak/KPOP-AI/refs/heads/main/A1.png",
     "questions": [
       {
@@ -15,6 +16,48 @@
       {
         "text": "Which planet is known as the Red Planet?",
         "options": ["Earth", "Mars", "Venus", "Jupiter"],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "difficulty": "Normal",
+    "imagePath": "https://raw.githubusercontent.com/Kojaaak/KPOP-AI/refs/heads/main/A2.png",
+    "questions": [
+      {
+        "text": "What is 15 × 3?",
+        "options": ["30", "35", "45", "50"],
+        "correctIndex": 2
+      },
+      {
+        "text": "Which gas do plants absorb?",
+        "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Helium"],
+        "correctIndex": 1
+      },
+      {
+        "text": "Who painted the Mona Lisa?",
+        "options": ["Van Gogh", "Picasso", "Leonardo da Vinci", "Rembrandt"],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "difficulty": "Hard",
+    "imagePath": "https://raw.githubusercontent.com/Kojaaak/KPOP-AI/refs/heads/main/A3.png",
+    "questions": [
+      {
+        "text": "What is the derivative of sin(x)?",
+        "options": ["cos(x)", "-cos(x)", "sin(x)", "-sin(x)"],
+        "correctIndex": 0
+      },
+      {
+        "text": "Which element has the atomic number 26?",
+        "options": ["Iron", "Copper", "Zinc", "Silver"],
+        "correctIndex": 0
+      },
+      {
+        "text": "What is the capital of Mongolia?",
+        "options": ["Astana", "Ulaanbaatar", "Tashkent", "Bishkek"],
         "correctIndex": 1
       }
     ]
